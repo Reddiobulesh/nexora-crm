@@ -1,0 +1,250 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --nexora-primary: #5367E8;
+  --nexora-primary-hover: #4255D6;
+  --nexora-secondary: #12A8A0;
+  --nexora-glow: rgba(83, 103, 232, 0.18);
+}
+
+@theme {
+  --color-bg-primary: #F5F7FB;
+  --color-sidebar: #17243A;
+  --color-primary: #5367E8;
+  --color-primary-hover: #4255D6;
+  --color-secondary: #12A8A0;
+  --color-card: #FFFFFF;
+  --color-text-main: #202B3C;
+  --color-text-secondary: #778398;
+  --color-border-subtle: #E6EAF0;
+  --font-sans: "Inter", "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #F5F7FB;
+    color: #202B3C;
+    overflow-x: clip;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  html.dark,
+  html.dark body {
+    background-color: #0B1120;
+    color: #F1F5F9;
+  }
+
+  * {
+    border-color: #E6EAF0;
+  }
+
+  html.dark * {
+    border-color: #263248;
+  }
+}
+
+/* =========================================================
+   DYNAMIC ACCENT COLOR OVERRIDES (LIVE THEME PICKER)
+   ========================================================= */
+.bg-\[\#5367E8\] {
+  background-color: var(--nexora-primary) !important;
+}
+
+.hover\:bg-\[\#4255D6\]:hover {
+  background-color: var(--nexora-primary-hover) !important;
+}
+
+.text-\[\#5367E8\] {
+  color: var(--nexora-primary) !important;
+}
+
+.border-\[\#5367E8\] {
+  border-color: var(--nexora-primary) !important;
+}
+
+.bg-\[\#12A8A0\] {
+  background-color: var(--nexora-secondary) !important;
+}
+
+.text-\[\#12A8A0\] {
+  color: var(--nexora-secondary) !important;
+}
+
+/* =========================================================
+   DARK MODE SURFACE & TEXT COMPATIBILITY LAYER
+   ========================================================= */
+html.dark .bg-white {
+  background-color: #131C2E !important;
+}
+
+html.dark .bg-white\/95 {
+  background-color: rgba(19, 28, 46, 0.95) !important;
+}
+
+html.dark .bg-\[\#F5F7FB\] {
+  background-color: #0B1120 !important;
+}
+
+html.dark .bg-\[\#F5F7FB\]\/70,
+html.dark .bg-\[\#F5F7FB\]\/60 {
+  background-color: rgba(30, 41, 59, 0.55) !important;
+}
+
+html.dark .bg-\[\#EEF2F7\]\/70 {
+  background-color: rgba(15, 23, 42, 0.8) !important;
+}
+
+html.dark .bg-slate-100 {
+  background-color: #1E293B !important;
+}
+
+html.dark .text-\[\#202B3C\] {
+  color: #F1F5F9 !important;
+}
+
+html.dark .text-\[\#778398\],
+html.dark .text-\[\#526075\] {
+  color: #94A3B8 !important;
+}
+
+html.dark .border-\[\#E6EAF0\] {
+  border-color: #263248 !important;
+}
+
+html.dark input,
+html.dark select,
+html.dark textarea {
+  color: #F1F5F9;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #64748B;
+}
+
+html.dark .recharts-cartesian-grid line {
+  stroke: #263248;
+}
+
+/* =========================================================
+   INTERACTIVE CURSOR BLOCK HIGHLIGHT & COLOR SHIFT
+   ========================================================= */
+main .rounded-2xl.border,
+main .rounded-xl.border {
+  transition:
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.2s ease,
+    box-shadow 0.22s ease,
+    background-color 0.22s ease;
+}
+
+main .rounded-2xl.border:hover {
+  border-color: var(--nexora-primary) !important;
+  box-shadow: 0 12px 26px -12px var(--nexora-glow),
+    0 0 0 1px var(--nexora-glow);
+}
+
+main .rounded-xl.border:hover {
+  border-color: var(--nexora-secondary) !important;
+  background-color: color-mix(in srgb, var(--nexora-primary) 6%, transparent) !important;
+  box-shadow: 0 6px 16px -8px var(--nexora-glow);
+}
+
+html.dark main .rounded-2xl.border:hover {
+  border-color: var(--nexora-primary) !important;
+  background-color: #182338 !important;
+  box-shadow: 0 14px 32px -10px var(--nexora-glow),
+    0 0 0 1px var(--nexora-glow);
+}
+
+html.dark main .rounded-xl.border:hover {
+  border-color: var(--nexora-secondary) !important;
+  background-color: color-mix(in srgb, var(--nexora-primary) 16%, #131C2E) !important;
+}
+
+/* Interactive table row cursor highlight */
+tbody tr {
+  transition: background-color 0.16s ease, transform 0.16s ease;
+}
+
+tbody tr:hover {
+  background-color: color-mix(in srgb, var(--nexora-primary) 7%, transparent) !important;
+}
+
+html.dark tbody tr:hover {
+  background-color: color-mix(in srgb, var(--nexora-primary) 18%, transparent) !important;
+}
+
+/* Button micro-interaction */
+button:not(:disabled),
+a[class*="bg-"] {
+  transition: transform 0.15s ease, box-shadow 0.18s ease, background-color 0.18s ease, opacity 0.18s ease;
+}
+
+button:not(:disabled):hover,
+a[class*="bg-"]:hover {
+  box-shadow: 0 6px 16px -6px var(--nexora-glow);
+}
+
+button:not(:disabled):active {
+  transform: scale(0.97);
+}
+
+/* =========================================================
+   BOTTOM-TO-TOP DISPLAY & STAGGERED ENTRANCE ANIMATIONS
+   ========================================================= */
+@keyframes nexoraBottomToTop {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-bottom-to-top {
+  animation: nexoraBottomToTop 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+main .grid > * {
+  animation: nexoraBottomToTop 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+main .grid > *:nth-child(1) { animation-delay: 0.02s; }
+main .grid > *:nth-child(2) { animation-delay: 0.06s; }
+main .grid > *:nth-child(3) { animation-delay: 0.10s; }
+main .grid > *:nth-child(4) { animation-delay: 0.14s; }
+main .grid > *:nth-child(5) { animation-delay: 0.18s; }
+main .grid > *:nth-child(6) { animation-delay: 0.22s; }
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

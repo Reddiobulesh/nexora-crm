@@ -1,0 +1,5 @@
+INVOICE #INV-2048
+Billed To: Lumina Analytics
+Package: Onboarding & Migration Package
+Amount Paid: $14,500.00
+Status: PAID

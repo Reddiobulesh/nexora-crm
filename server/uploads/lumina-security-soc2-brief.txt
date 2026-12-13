@@ -1,0 +1,4 @@
+NEXORA CRM Security Brief
+- AES-256 Encryption at rest & TLS 1.3 in transit
+- Email OTP Login Verification & Admin Access Approval
+- SAML 2.0 / Okta Metadata Compatible

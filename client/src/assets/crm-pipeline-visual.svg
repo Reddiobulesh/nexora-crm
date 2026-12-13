@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="640" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A2945" />
+      <stop offset="100%" stop-color="#0F192B" />
+    </linearGradient>
+    <linearGradient id="indigoGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5367E8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#12A8A0" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="120" x2="0" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#12A8A0" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#12A8A0" stop-opacity="0.0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="340" rx="20" fill="url(#bgGrad)" stroke="#334155" stroke-opacity="0.55" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-opacity="0.25" stroke-dasharray="4 4">
+    <line x1="36" y1="90" x2="604" y2="90" />
+    <line x1="36" y1="150" x2="604" y2="150" />
+    <line x1="36" y1="210" x2="604" y2="210" />
+    <line x1="36" y1="270" x2="604" y2="270" />
+  </g>
+
+  <!-- Window Header Dots -->
+  <circle cx="32" cy="26" r="5" fill="#F43F5E" fill-opacity="0.85" />
+  <circle cx="48" cy="26" r="5" fill="#F59E0B" fill-opacity="0.85" />
+  <circle cx="64" cy="26" r="5" fill="#10B981" fill-opacity="0.85" />
+  <rect x="88" y="21" width="140" height="10" rx="5" fill="#334155" fill-opacity="0.7" />
+  <rect x="520" y="18" width="90" height="16" rx="8" fill="#12A8A0" fill-opacity="0.2" stroke="#12A8A0" stroke-opacity="0.5" />
+
+  <!-- Top KPI Mini Cards -->
+  <rect x="30" y="54" width="180" height="66" rx="12" fill="#1E293B" fill-opacity="0.85" stroke="#475569" stroke-opacity="0.45" />
+  <rect x="46" y="70" width="76" height="8" rx="4" fill="#94A3B8" fill-opacity="0.55" />
+  <rect x="46" y="88" width="96" height="14" rx="5" fill="#FFFFFF" fill-opacity="0.92" />
+  <circle cx="182" cy="86" r="14" fill="#5367E8" fill-opacity="0.22" />
+  <path d="M176 88 L180 84 L184 87 L189 81" stroke="#818CF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <rect x="230" y="54" width="180" height="66" rx="12" fill="#1E293B" fill-opacity="0.85" stroke="#475569" stroke-opacity="0.45" />
+  <rect x="246" y="70" width="84" height="8" rx="4" fill="#94A3B8" fill-opacity="0.55" />
+  <rect x="246" y="88" width="82" height="14" rx="5" fill="#12A8A0" />
+  <circle cx="382" cy="86" r="14" fill="#12A8A0" fill-opacity="0.2" />
+  <path d="M376 86 L380 90 L388 82" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <rect x="430" y="54" width="180" height="66" rx="12" fill="#1E293B" fill-opacity="0.85" stroke="#475569" stroke-opacity="0.45" />
+  <rect x="446" y="70" width="72" height="8" rx="4" fill="#94A3B8" fill-opacity="0.55" />
+  <rect x="446" y="88" width="92" height="14" rx="5" fill="#818CF8" />
+  <circle cx="582" cy="86" r="14" fill="#818CF8" fill-opacity="0.2" />
+  <circle cx="582" cy="86" r="5" fill="#818CF8" />
+
+  <!-- Revenue Area Chart Card -->
+  <rect x="30" y="138" width="376" height="172" rx="14" fill="#162136" fill-opacity="0.9" stroke="#334155" stroke-opacity="0.65" />
+  <path d="M52 274 C92 256, 118 228, 152 232 C188 236, 214 190, 250 198 C286 206, 316 158, 384 156 L384 282 L52 282 Z" fill="url(#areaGrad)" />
+  <path d="M52 274 C92 256, 118 228, 152 232 C188 236, 214 190, 250 198 C286 206, 316 158, 384 156" stroke="url(#indigoGlow)" stroke-width="3.5" stroke-linecap="round" />
+  <circle cx="152" cy="232" r="5" fill="#5367E8" stroke="#FFFFFF" stroke-width="2" />
+  <circle cx="250" cy="198" r="5" fill="#5367E8" stroke="#FFFFFF" stroke-width="2" />
+  <circle cx="384" cy="156" r="6" fill="#12A8A0" stroke="#FFFFFF" stroke-width="2.5" />
+
+  <!-- Pipeline Stack Card -->
+  <rect x="424" y="138" width="186" height="172" rx="14" fill="#162136" fill-opacity="0.9" stroke="#334155" stroke-opacity="0.65" />
+  <rect x="440" y="156" width="90" height="9" rx="4.5" fill="#E2E8F0" fill-opacity="0.85" />
+
+  <rect x="440" y="180" width="154" height="32" rx="8" fill="#1E293B" stroke="#5367E8" stroke-opacity="0.45" />
+  <rect x="452" y="191" width="68" height="8" rx="4" fill="#94A3B8" />
+  <rect x="546" y="189" width="36" height="12" rx="6" fill="#5367E8" fill-opacity="0.3" />
+
+  <rect x="440" y="222" width="154" height="32" rx="8" fill="#1E293B" stroke="#12A8A0" stroke-opacity="0.45" />
+  <rect x="452" y="233" width="84" height="8" rx="4" fill="#94A3B8" />
+  <rect x="546" y="231" width="36" height="12" rx="6" fill="#12A8A0" fill-opacity="0.3" />
+
+  <rect x="440" y="264" width="154" height="32" rx="8" fill="#1E293B" stroke="#10B981" stroke-opacity="0.45" />
+  <rect x="452" y="275" width="76" height="8" rx="4" fill="#94A3B8" />
+  <rect x="546" y="273" width="36" height="12" rx="6" fill="#10B981" fill-opacity="0.3" />
+</svg>
